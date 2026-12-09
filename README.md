@@ -40,5 +40,6 @@ A free camera that shows your real, unmirrored image live, the way everyone else
 
 ## Connect
 
+- Official page: [ahujaarpit.github.io](https://ahujaarpit.github.io/)
 - LinkedIn: [linkedin.com/in/ahujaarpit](https://www.linkedin.com/in/ahujaarpit)
 - YouTube: [youtube.com/@arpit_ahuja](https://www.youtube.com/@arpit_ahuja)
