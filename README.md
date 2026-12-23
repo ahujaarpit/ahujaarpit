@@ -40,7 +40,7 @@ A free camera that shows your real, unmirrored image live, the way everyone else
 
 ## Connect
 
-- Official page: [ahujaarpit.github.io](https://ahujaarpit.github.io/)
+- Official website: [arpitahuja.in](https://arpitahuja.in/)
 - Portrait: [arpit-ahuja.jpg](https://ahujaarpit.github.io/arpit-ahuja.jpg)
 - LinkedIn: [linkedin.com/in/ahujaarpit](https://www.linkedin.com/in/ahujaarpit)
 - Topmate: [topmate.io/arpitahuja](https://topmate.io/arpitahuja)
